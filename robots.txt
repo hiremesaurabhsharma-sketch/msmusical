@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hiremesaurabhsharma-sketch.github.io/msmusical/sitemap.xml
